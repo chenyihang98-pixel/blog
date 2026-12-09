@@ -4,8 +4,8 @@
 
 ## 系列列表
 
-| 系列 | 内容 |
-|---|---|
-| [LLM 基础概念](llm/README.md) | 七篇文章，依次讲解 LLM、Token、Context、RAG、Prompt、MCP 和 AI Agent。 |
+| 系列 | 内容 | 在线阅读 |
+|---|---|:-:|
+| [LLM 基础概念](llm/README.md) | 七篇文章，依次讲解 LLM、Token、Context、RAG、Prompt、MCP 和 AI Agent。 | [打开](https://chenyihang98-pixel.github.io/blog/llm/) |
 
 点击名称查看该系列的文章列表。

@@ -2,9 +2,11 @@
 
 <p align="center"><b>七篇文章，依次讲解 LLM、Token、Context、RAG、Prompt、MCP 和 AI Agent。</b></p>
 
+<p align="center"><a href="https://chenyihang98-pixel.github.io/blog/llm/">在线阅读</a> · <a href="https://qiita.com/CHEN98/stocks/4f9c47a632be1413f378">日文版（Qiita）</a></p>
+
 <p align="center"><a href="../README.md">blog</a> 中的一个系列</p>
 
-本系列收录七篇讲解 LLM 基础概念的文章。原文为日文，发表于 [Qiita](https://qiita.com/CHEN98/stocks/4f9c47a632be1413f378)，此处为中文版。各篇可单独阅读。
+本系列收录七篇讲解 LLM 基础概念的文章。原文为日文，发表于 Qiita，此处为中文版。各篇可单独阅读。在线阅读页将七篇合为一页，带目录和搜索。
 
 ## 文章列表
 
